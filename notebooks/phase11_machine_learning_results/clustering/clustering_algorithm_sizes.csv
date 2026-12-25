@@ -1,0 +1,14 @@
+Algorithm,Cluster,Customers,Share (%),Is Noise
+K-Means,0,1142,14.274999999999999,False
+K-Means,1,2735,34.1875,False
+K-Means,2,1252,15.65,False
+K-Means,3,2625,32.8125,False
+K-Means,4,246,3.075,False
+DBSCAN,-1,217,2.7125,True
+DBSCAN,0,7626,95.325,False
+DBSCAN,1,157,1.9625,False
+Agglomerative,0,7754,96.925,False
+Agglomerative,1,241,3.0124999999999997,False
+Agglomerative,2,3,0.0375,False
+Agglomerative,3,1,0.0125,False
+Agglomerative,4,1,0.0125,False

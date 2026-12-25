@@ -1,0 +1,43 @@
+{
+    "model_name": "Baseline - Logistic Regression",
+    "target": "is_late",
+    "threshold": 0.06,
+    "features": [
+        "purchase_hour",
+        "purchase_day_of_week",
+        "purchase_month",
+        "is_weekend",
+        "promised_delivery_days",
+        "total_weight",
+        "total_volume",
+        "average_product_price",
+        "merchandise_value",
+        "number_of_products",
+        "unique_products",
+        "number_of_sellers",
+        "interstate_shipping",
+        "customer_state",
+        "average_shipping_distance",
+        "maximum_shipping_distance",
+        "max_installments",
+        "unique_categories"
+    ],
+    "training_samples": 54194,
+    "validation_samples": 17254,
+    "testing_samples": 19294,
+    "false_negative_cost": 50,
+    "false_positive_cost": 10,
+    "test_metrics": {
+        "Accuracy": 0.6944127708095781,
+        "Balanced Accuracy": 0.6679337969765449,
+        "Precision": 0.07084155161078239,
+        "Recall": 0.6394658753709199,
+        "F1": 0.12755253033441846,
+        "ROC-AUC": 0.7246113110244878,
+        "PR-AUC (AP)": 0.0756817501073671,
+        "TN": 12967.0,
+        "FP": 5653.0,
+        "FN": 243.0,
+        "TP": 431.0
+    }
+}

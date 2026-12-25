@@ -1,0 +1,47 @@
+{
+    "analysis_type": "Retrospective customer segmentation",
+    "random_state": 42,
+    "original_customers": 96096,
+    "eligible_customers": 93358,
+    "comparison_sample_size": 8000,
+    "features": [
+        "R",
+        "F",
+        "M",
+        "average_order_value",
+        "average_delivery_days",
+        "average_review_score"
+    ],
+    "log_transformed_features": [
+        "R",
+        "F",
+        "M",
+        "average_order_value",
+        "average_delivery_days"
+    ],
+    "selected_k": 5,
+    "kmeans_silhouette": 0.2685727994135919,
+    "minimum_cluster_share": 0.01,
+    "dbscan_epsilon": 0.8157891634275648,
+    "dbscan_min_samples": 5,
+    "agglomerative_linkage": "average",
+    "rfm_adjusted_rand_index": 0.22443160529723533,
+    "rfm_normalized_mutual_information": 0.37126580131419945,
+    "pca_components_90": 5,
+    "pca_components_95": 5,
+    "pca_explained_variance": [
+        0.33910123533790903,
+        0.22523445108503712,
+        0.1661884298670938,
+        0.16033540872505866,
+        0.10913639126765699,
+        4.083717244349393e-06
+    ],
+    "limitations": [
+        "Retrospective analysis, not future customer prediction.",
+        "DBSCAN and Agglomerative fitted on a common sample.",
+        "DBSCAN quality metrics exclude noise.",
+        "Algorithm parameters selected on the analysis dataset.",
+        "Business recommendations require experimental validation."
+    ]
+}

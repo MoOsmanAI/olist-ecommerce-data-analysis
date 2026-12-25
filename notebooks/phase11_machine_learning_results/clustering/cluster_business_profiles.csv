@@ -1,0 +1,6 @@
+Cluster,Customers,Above Average Features,Below Average Features,Description,Suggested Action
+0,13025,average_delivery_days,average_review_score,Low satisfaction; Slow delivery experience,Investigate service complaints; Investigate logistics performance
+1,31401,None,"M, average_order_value",Low order value,Test relevant product bundles
+2,2801,"F, M",None,High monetary value; Frequent purchasing,Test loyalty benefits
+3,31345,"average_order_value, M",None,High monetary value,Test loyalty benefits
+4,14786,None,"R, average_delivery_days",Recent customers,Monitor and test general engagement

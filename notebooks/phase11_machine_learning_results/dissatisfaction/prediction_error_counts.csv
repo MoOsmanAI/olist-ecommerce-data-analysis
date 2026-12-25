@@ -1,0 +1,5 @@
+,Checkout,Post-delivery
+False Negative,1172,1161
+False Positive,1186,1081
+True Negative,15485,15590
+True Positive,369,380

@@ -1,0 +1,58 @@
+{
+    "delivery_duration": {
+        "model_name": "Gradient Boosting",
+        "features": [
+            "purchase_hour",
+            "purchase_day_of_week",
+            "purchase_month",
+            "is_weekend",
+            "promised_delivery_days",
+            "total_weight",
+            "total_volume",
+            "average_product_price",
+            "merchandise_value",
+            "number_of_products",
+            "unique_products",
+            "number_of_sellers",
+            "interstate_shipping",
+            "customer_state",
+            "average_shipping_distance",
+            "maximum_shipping_distance",
+            "max_installments",
+            "unique_categories"
+        ],
+        "target": "delivery_duration",
+        "training_samples": 54194,
+        "validation_samples": 17254,
+        "testing_samples": 19294,
+        "test_metrics": {
+            "MAE": 4.1346360130762,
+            "MSE": 30.86638820452082,
+            "RMSE": 5.555752712686267,
+            "R2": 0.11337626754466901,
+            "Median AE": 3.5024069287246533
+        }
+    },
+    "freight_estimation": {
+        "model_name": "Random Forest",
+        "features": [
+            "product_weight_g",
+            "product_volume_cm3",
+            "price",
+            "product_category_name_english",
+            "distance_km",
+            "interstate_shipping"
+        ],
+        "target": "freight_value",
+        "training_samples": 67590,
+        "validation_samples": 22528,
+        "testing_samples": 22532,
+        "test_metrics": {
+            "MAE": 5.5523937272252075,
+            "MSE": 145.52707492709564,
+            "RMSE": 12.063460321445735,
+            "R2": 0.5888274314700717,
+            "Median AE": 2.515874045392227
+        }
+    }
+}
